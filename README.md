@@ -148,3 +148,21 @@ While implementing the project, I faced a problem loading the CSS and JavaScript
 The method used to create the links was modified so that the files work correctly in both environments.
 
 The project was also tested with a new database to make sure that another developer can run it by following the steps in this file.
+
+
+
+## Assignment 3 - Cloud Deployment
+
+Provider: iximiuz Labs - Docker Playground
+
+Deployment steps:
+1. Start a Docker Playground.
+2. Clone the GitHub repository.
+3. Configure the .env file with strong passwords.
+4. Set the application port to 8080:80 for external access.
+5. Run docker compose up -d --build.
+6. Expose port 8080 as Public and test it in a private browser window.
+
+Trial URL: http://6b1193d4bad28ee0411d3754-d1caec.node-eu-13e2.iximiuz.com
+
+The website was successfully accessed from a private browser window on December 3, 2026. This is a temporary playground deployment, not a permanent VPS. The link stops working when the session expires.
