@@ -64,3 +64,42 @@ This assignment helped me understand how to run a PHP application and a MySQL da
 I also learned how to solve basic Docker problems, manage my project with Git, and publish it on GitHub with clear documentation.
 
 Most importantly, I learned how to prepare a project so another developer can download and run it by following the instructions in the README.
+
+
+## 4. Assignment #3 – Cloud Deployment on iximiuz Labs
+
+### Cloud Platform
+I used iximiuz Labs Docker Playground to deploy my News Portal project in a cloud-based Linux environment. The playground provided Git, Docker, and Docker Compose.
+
+### Deployment Steps
+1. Started a Docker Playground.
+2. Cloned my project from GitHub.
+3. Created the `.env` configuration file.
+4. Configured the database passwords.
+5. Updated the Docker port mapping to allow external access.
+6. Built and started the PHP and MySQL containers using Docker Compose.
+7. Exposed port 8080 and tested the website in a private browser window.
+
+### Problems and Solutions
+
+**Problem 1: Docker was not installed**
+
+I initially used an Ubuntu Playground where Docker was not installed. I solved this by switching to Docker Playground, which already included Docker.
+
+**Problem 2: Website accessible only through localhost**
+
+The application was initially bound to `127.0.0.1`. I changed the port mapping so the playground could access port 8080.
+
+**Problem 3: Public link connection error**
+
+The public link initially displayed an upstream connection error. After testing the port and changing the exposure settings, I successfully opened the website through an external link.
+
+**Problem 4: Limited playground lifetime**
+
+The free playground has a limited session duration. The website stops working when the session expires.
+
+### Final Result
+
+The application and MySQL containers ran successfully. The website was accessible through a public iximiuz link and was tested in a private browser window without logging into iximiuz.
+
+This deployment was successful as a temporary cloud experiment, but iximiuz Playground is not a permanent production VPS.
